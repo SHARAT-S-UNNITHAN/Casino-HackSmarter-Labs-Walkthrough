@@ -1,0 +1,36 @@
+Warning: Permanently added '[10.1.66.164]:2222' (ED25519) to the list of known hosts.
+** WARNING: connection is not using a post-quantum key exchange algorithm.
+** This session may be vulnerable to "store now, decrypt later" attacks.
+** The server may need to be upgraded. See https://openssh.com/pq.html
+uid=1000(george) gid=1000(george) groups=1000(george)
+
+We trust you have received the usual lecture from the local System
+Administrator. It usually boils down to these three things:
+
+    #1) Respect the privacy of others.
+    #2) Think before you type.
+    #3) With great power comes great responsibility.
+
+sudo: a terminal is required to read the password; either use the -S option to read from standard input or configure an askpass helper
+sudo: a password is required
+/home/david:
+total 20
+drwxr-xr-x 2 david david 4096 Dec 19 15:09 .
+drwxr-xr-x 1 root  root  4096 Dec 19 15:09 ..
+-rw-r--r-- 1 david david  220 Mar 27  2022 .bash_logout
+-rw-r--r-- 1 david david 3526 Mar 27  2022 .bashrc
+-rw-r--r-- 1 david david  807 Mar 27  2022 .profile
+
+/home/george:
+total 32
+drwxr-xr-x 3 george george 4096 Dec 19 15:09 .
+drwxr-xr-x 1 root   root   4096 Dec 19 15:09 ..
+-rw-r--r-- 1 george george  786 Dec 19 15:09 .bash_history
+-rw-r--r-- 1 george george  220 Mar 27  2022 .bash_logout
+-rw-r--r-- 1 george george 3526 Mar 27  2022 .bashrc
+-rw-r--r-- 1 george george  807 Mar 27  2022 .profile
+drwxr-xr-x 2 george george 4096 Dec 19 15:09 .ssh
+-rw-r--r-- 1 george george   39 Dec 19 15:09 user.txt
+root:x:0:0:root:/root:/bin/bash
+george:x:1000:1000::/home/george:/bin/bash
+david:x:1001:1001::/home/david:/bin/bash

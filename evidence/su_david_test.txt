@@ -1,0 +1,15 @@
+Warning: Permanently added '[10.1.66.164]:2222' (ED25519) to the list of known hosts.
+** WARNING: connection is not using a post-quantum key exchange algorithm.
+** This session may be vulnerable to "store now, decrypt later" attacks.
+** The server may need to be upgraded. See https://openssh.com/pq.html
+Password: 
+uid=1001(david) gid=1001(david) groups=1001(david),4(adm)
+06649600ceb2
+uid=1001(david) gid=1001(david) groups=1001(david),4(adm)
+total 20
+drwxr-xr-x 2 david david 4096 Dec 19 15:09 .
+drwxr-xr-x 1 root  root  4096 Dec 19 15:09 ..
+-rw-r--r-- 1 david david  220 Mar 27  2022 .bash_logout
+-rw-r--r-- 1 david david 3526 Mar 27  2022 .bashrc
+-rw-r--r-- 1 david david  807 Mar 27  2022 .profile
+Connection to 10.1.66.164 closed.

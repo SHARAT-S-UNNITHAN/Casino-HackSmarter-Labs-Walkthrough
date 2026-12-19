@@ -1,0 +1,30 @@
+Warning: Permanently added '[10.1.66.164]:2222' (ED25519) to the list of known hosts.
+** WARNING: connection is not using a post-quantum key exchange algorithm.
+** This session may be vulnerable to "store now, decrypt later" attacks.
+** The server may need to be upgraded. See https://openssh.com/pq.html
+Password: 
+uid=1001(david) gid=1001(david) groups=1001(david),4(adm)
+total 240
+drwxr-xr-x 1 root root   4096 Dec 19 15:09 .
+drwxr-xr-x 1 root root   4096 Jul 21  2025 ..
+-rw-r--r-- 1 root root   9140 Aug  9 22:39 alternatives.log
+drwxr-xr-x 1 root root   4096 Aug  9 22:38 apt
+-rw-rw---- 1 root utmp      0 Jul 21  2025 btmp
+-rw-r--r-- 1 root root 145056 Aug  9 22:39 dpkg.log
+-rw-r--r-- 1 root root  32064 Dec 19 15:09 faillog
+-rw-rw-r-- 1 root utmp 292584 Dec 19 15:14 lastlog
+-rw-r----- 1 root adm     612 Dec 19 15:09 provisioning.log
+drwxr-xr-x 3 root root   4096 Aug  9 22:39 runit
+drwxr-xr-x 2 root root   4096 Mar 21  2021 supervisor
+-rw-r--r-- 1 root root   1112 Dec 19 15:14 supervisord.log
+-rw-rw-r-- 1 root utmp   1152 Dec 19 15:14 wtmp
+=== provisioning.log ===
+2026-08-01 03:14:02 [INFO] Starting automated cluster provisioning for Hack Smarter World host node...
+2026-08-01 03:14:15 [INFO] Configuring network interfaces eth0 (VLAN 402)...
+2026-08-01 03:14:22 [INFO] Initializing MariaDB production instance...
+2026-08-01 03:14:28 [INFO] Seeding resort guest database tables...
+2026-08-01 03:14:30 [SUCCESS] Applied security policy for root access.
+2026-08-01 03:14:31 [DEBUG] Saved system root sync credential: R3s0rt_Sup3r_S3cr3t_R00t_2026!
+2026-08-01 03:14:35 [INFO] Generating SSH host key certificates...
+2026-08-01 03:14:45 [INFO] Deployment completed successfully.
+Connection to 10.1.66.164 closed.

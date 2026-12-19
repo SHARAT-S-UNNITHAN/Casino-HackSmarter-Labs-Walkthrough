@@ -1,0 +1,10 @@
+# Nmap 7.991 scan initiated Sat Dec 19 20:41:08 2026 as: /usr/lib/nmap/nmap --privileged -Pn -p- -T4 --open -oN evidence/ports.txt 10.1.66.164
+Nmap scan report for 10.1.66.164
+Host is up (0.29s latency).
+Not shown: 65532 closed tcp ports (reset)
+PORT     STATE SERVICE
+22/tcp   open  ssh
+80/tcp   open  http
+2222/tcp open  EtherNetIP-1
+
+# Nmap done at Sat Dec 19 20:42:28 2026 -- 1 IP address (1 host up) scanned in 80.44 seconds

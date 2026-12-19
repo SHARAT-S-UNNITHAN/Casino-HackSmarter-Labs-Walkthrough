@@ -1,0 +1,7 @@
+PING 10.1.66.164 (10.1.66.164) 56(84) bytes of data.
+64 bytes from 10.1.66.164: icmp_seq=1 ttl=62 time=291 ms
+64 bytes from 10.1.66.164: icmp_seq=2 ttl=62 time=290 ms
+
+--- 10.1.66.164 ping statistics ---
+2 packets transmitted, 2 received, 0% packet loss, time 1001ms
+rtt min/avg/max/mdev = 290.150/290.403/290.657/0.253 ms

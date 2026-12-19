@@ -1,0 +1,10 @@
+HTTP/1.1 302 FOUND
+Server: Werkzeug/3.1.8 Python/3.10.18
+Date: Sat, 19 Dec 2026 15:13:00 GMT
+Content-Type: text/html; charset=utf-8
+Content-Length: 207
+Location: /dashboard
+Vary: Cookie
+Set-Cookie: session=.eJxVjs0KwjAQhF8l7rmFVlCkNy8qXnvwIKXEZGtCfyLZzUFK391VUPA0y_DtzMzQdoMmhwTVdQbFIkDJGCSCDPaJHU7sjWa0ioM6adOretSRMapLiINVJ393ef1AAS7-4FfQLE0G1tNj0M920iNCBWcRkkfPTmLvCUmaZjAOTR8St1YKBFsX621e7PKyFKrzkfgvQEwZ-_O-cTGEsZ3SeMMIVVlsMmD_PqFmPVkdrTp-CpflBbLBT6c.ayae_A.EDECW7nPwHtxnfJ5n2z_28kG9Gk; HttpOnly; Path=/
+Connection: close
+

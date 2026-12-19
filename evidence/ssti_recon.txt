@@ -1,0 +1,49 @@
+=== id; hostname; uname -a; sudo -l ===
+uid=33(www-data) gid=33(www-data) groups=33(www-data)
+06649600ceb2
+Linux 06649600ceb2 7.0.0-1010-aws #10~24.04.1-Ubuntu SMP PREEMPT Mon Jul 27 17:41:33 UTC 2026 x86_64 GNU/Linux
+PRETTY_NAME="Debian GNU/Linux 11 (bullseye)"
+NAME="Debian GNU/Linux"
+VERSION_ID="11"
+VERSION="11 (bullseye)"
+
+We trust you have received the usual lecture from the local System
+Administrator. It usually boils down to these three things:
+
+    #1) Respect the privacy of others.
+    #2) Think before you type.
+    #3) With great power comes great responsibility.
+
+sudo: a terminal is required to read the password; either use the -S option to read from standard input or configure an askpass helper
+sudo: a password is required
+
+=== /etc/passwd users ===
+root:x:0:0:root:/root:/bin/bash
+george:x:1000:1000::/home/george:/bin/bash
+david:x:1001:1001::/home/david:/bin/bash
+=== home dirs ===
+/home:
+total 16
+drwxr-xr-x 1 root   root   4096 Dec 19 15:09 .
+drwxr-xr-x 1 root   root   4096 Dec 19 15:09 ..
+drwxr-xr-x 2 david  david  4096 Dec 19 15:09 david
+drwxr-xr-x 3 george george 4096 Dec 19 15:09 george
+
+/home/david:
+total 20
+drwxr-xr-x 2 david david 4096 Dec 19 15:09 .
+drwxr-xr-x 1 root  root  4096 Dec 19 15:09 ..
+-rw-r--r-- 1 david david  220 Mar 27  2022 .bash_logout
+-rw-r--r-- 1 david david 3526 Mar 27  2022 .bashrc
+-rw-r--r-- 1 david david  807 Mar 27  2022 .profile
+
+/home/george:
+total 32
+drwxr-xr-x 3 george george 4096 Dec 19 15:09 .
+drwxr-xr-x 1 root   root   4096 Dec 19 15:09 ..
+-rw-r--r-- 1 george george  786 Dec 19 15:09 .bash_history
+-rw-r--r-- 1 george george  220 Mar 27  2022 .bash_logout
+-rw-r--r-- 1 george george 3526 Mar 27  2022 .bashrc
+-rw-r--r-- 1 george george  807 Mar 27  2022 .profile
+drwxr-xr-x 2 george george 4096 Dec 19 15:09 .ssh
+-rw-r--r-- 1 george george   39 Dec 19 15:09 user.txt

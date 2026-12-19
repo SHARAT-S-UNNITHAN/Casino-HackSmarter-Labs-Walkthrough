@@ -1,0 +1,24 @@
+Linux 06649600ceb2 7.0.0-1010-aws #10~24.04.1-Ubuntu SMP PREEMPT Mon Jul 27 17:41:33 UTC 2026 x86_64
+
+The programs included with the Debian GNU/Linux system are free software;
+the exact distribution terms for each program are described in the
+individual files in /usr/share/doc/*/copyright.
+
+Debian GNU/Linux comes with ABSOLUTELY NO WARRANTY, to the extent
+permitted by applicable law.
+[?2004hdavid@06649600ceb2:~$ su - root -c 'id; hostname; whoami; cat /root/root.txt; ls -la /root'
+[?2004lPassword: 
+uid=0(root) gid=0(root) groups=0(root)
+06649600ceb2
+root
+HSM{r3s0rt_w1f1_c0mpete_syst3m_pwn3d!}
+total 24
+drwx------ 1 root root 4096 Dec 19 15:09 .
+drwxr-xr-x 1 root root 4096 Dec 19 15:09 ..
+-rw-r--r-- 1 root root  571 Apr 10  2021 .bashrc
+-rw-r--r-- 1 root root  161 Jul  9  2019 .profile
+-rw------- 1 root root    0 Jul 22  2025 .python_history
+-rw-r--r-- 1 root root  169 Jul 22  2025 .wget-hsts
+-rw------- 1 root root   39 Dec 19 15:09 root.txt
+[?2004hdavid@06649600ceb2:~$ exit
+[?2004llogout

@@ -1,0 +1,62 @@
+=== /home/george/user.txt ===
+HSM{g30rg3_n33ds_b3tt3r_ssh_k3y_p3rms}
+
+=== /home/george/.bash_history ===
+cd /var/www/app
+ls -la
+systemctl status gunicorn
+python3 -m pip install -r requirements.txt
+tail -f /var/log/syslog
+cat /etc/netplan/01-netcfg.yaml
+uptime
+htop
+ifconfig
+netstat -tulpn
+cd /etc/ssh/
+cat sshd_config | grep -v '^#'
+cd /home/george
+ls -la
+ssh-keygen -t rsa -b 2048
+cat .ssh/id_rsa.pub >> .ssh/authorized_keys
+chmod 644 .ssh/id_rsa
+sudo systemctl restart ssh
+w
+whoami
+df -h
+free -m
+su david
+DavidPass2026!#
+exit
+history -c
+mysql -u david -p'DavidPass2026!#' -h 127.0.0.1 resort_db
+cd /opt/
+ls -la
+cat /var/log/provisioning.log
+echo "Restarting service..."
+python3 app.py
+ps aux | grep python
+curl http://127.0.0.1/api/v1/rooms/status
+curl http://127.0.0.1/login
+clear
+date
+ping -c 4 8.8.8.8
+dig hacksmarter.sec
+cat /etc/hosts
+sudo ufw status
+traceroute 10.40.0.1
+cd ~
+ls -la
+
+=== /home/george/.ssh ls ===
+total 20
+drwxr-xr-x 2 george george 4096 Dec 19 15:09 .
+drwxr-xr-x 3 george george 4096 Dec 19 15:09 ..
+-rw-r--r-- 1 george george  399 Dec 19 15:09 authorized_keys
+-rw-r--r-- 1 george george 1823 Dec 19 15:09 id_rsa
+-rw-r--r-- 1 george george  399 Dec 19 15:09 id_rsa.pub
+--- /home/george/.ssh/authorized_keys
+ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABAQDuD1XNHF+ezC1JDnoour8Y9e5n6aZAUckUnR4AkIn6qA10H92NoQF5alkS0L0nr2luPeiGVnCKBzMDDzJy7KKJH5TztNjTYOPoTAaVsQVy/vB4lOckHSCfR99INBITMq1gmW2d7jOs2pQRw145MV3zXQFDvlIcmsIeTnpB5R7h+0EAQaludpLqYrKJqEY1pv2oJFV/L7wNZPa4/FK7czpHzWinu8ycxyBukn7hMzNAiKLMqlfCOO7mY+nTBWrULTzsKRosRcdW4QTBXa30Hu/FPmT7MG7fSrEsHH1+hywFEG1z3eG+9BBCk2E02J1JS6v/6ww/QY6nDp05XRf4ZLN3 root@06649600ceb2
+--- /home/george/.ssh/id_rsa
+[private SSH key redacted from public evidence; stored outside the repo]
+--- /home/george/.ssh/id_rsa.pub
+ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABAQDuD1XNHF+ezC1JDnoour8Y9e5n6aZAUckUnR4AkIn6qA10H92NoQF5alkS0L0nr2luPeiGVnCKBzMDDzJy7KKJH5TztNjTYOPoTAaVsQVy/vB4lOckHSCfR99INBITMq1gmW2d7jOs2pQRw145MV3zXQFDvlIcmsIeTnpB5R7h+0EAQaludpLqYrKJqEY1pv2oJFV/L7wNZPa4/FK7czpHzWinu8ycxyBukn7hMzNAiKLMqlfCOO7mY+nTBWrULTzsKRosRcdW4QTBXa30Hu/FPmT7MG7fSrEsHH1+hywFEG1z3eG+9BBCk2E02J1JS6v/6ww/QY6nDp05XRf4ZLN3 root@06649600ceb2

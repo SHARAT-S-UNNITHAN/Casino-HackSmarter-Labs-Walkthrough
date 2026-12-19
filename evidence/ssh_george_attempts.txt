@@ -1,0 +1,9 @@
+Warning: Permanently added '10.1.66.164' (ED25519) to the list of known hosts.
+george@10.1.66.164: Permission denied (publickey).
+Warning: Permanently added '[10.1.66.164]:2222' (ED25519) to the list of known hosts.
+** WARNING: connection is not using a post-quantum key exchange algorithm.
+** This session may be vulnerable to "store now, decrypt later" attacks.
+** The server may need to be upgraded. See https://openssh.com/pq.html
+uid=1000(george) gid=1000(george) groups=1000(george)
+06649600ceb2
+HSM{g30rg3_n33ds_b3tt3r_ssh_k3y_p3rms}
