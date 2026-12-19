@@ -35,17 +35,17 @@
 
 ```mermaid
 flowchart LR
-    A[Only portal IP<br/>10.1.66.164] --> B[nmap<br/>22 · 80 · 2222]
-    B --> C[app.min.js.map<br/>source-map disclosure]
-    C --> D[GET /api/v1/rooms/status<br/>IDOR: room 105 = Smith]
-    D --> E[POST /login<br/>guest session]
-    E --> F[/profile display_name<br/>Jinja2 SSTI]
-    F --> G[SSTI RCE<br/>www-data]
-    G --> H[user.txt + .bash_history<br/>david password + george id_rsa]
-    H --> I[SSH george :2222<br/>su david]
-    I --> J[david in adm group<br/>/var/log/provisioning.log]
-    J --> K[plaintext root credential<br/>su - root]
-    K --> L[ROOT<br/>root.txt]
+    A["Only portal IP<br/>10.1.66.164"] --> B["nmap<br/>22 · 80 · 2222"]
+    B --> C["app.min.js.map<br/>source-map disclosure"]
+    C --> D["GET /api/v1/rooms/status<br/>IDOR: room 105 = Smith"]
+    D --> E["POST /login<br/>guest session"]
+    E --> F["/profile display_name<br/>Jinja2 SSTI"]
+    F --> G["SSTI RCE<br/>www-data"]
+    G --> H["user.txt + .bash_history<br/>david password + george id_rsa"]
+    H --> I["SSH george :2222<br/>su david"]
+    I --> J["david in adm group<br/>/var/log/provisioning.log"]
+    J --> K["plaintext root credential<br/>su - root"]
+    K --> L["ROOT<br/>root.txt"]
 ```
 
 ```text
